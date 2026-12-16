@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+public_dataset/
+cache/
+catboost_info/
+/features
+*.tmp
+.DS_Store
